@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+header{
+    background: #ffffff;
+    border-bottom: 2px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: bold;
+    color: burlywood;
+    letter-spacing: 2px;
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+from {opacity: 0; transform: translateY(-10px);} 
+to {opacity: 1; transform: translateY(0);}
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+h2{
+    color: #444;
+    border-left: 6px solid burlywood;
+    padding-left: 10px;
+}
+
+.section{
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    animation: fadeIn 0.8s ease;
+}
+
+textarea, input, ul{
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+button{
+    background: burlywood;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
